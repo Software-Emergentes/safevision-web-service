@@ -7,3 +7,5 @@ obj/
 *.runtimeconfig.json
 # Ignore runtimeconfig.json files in bin folder
 **/bin/*.runtimeconfig.json
+config.bat
+node_modules
